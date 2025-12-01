@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admissions - DIU</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-container">
+    <div class="logo">DIU</div>
+    <button class="nav-toggle">☰</button>
+    <nav class="nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="academics.html">Academics</a></li>
+        <li><a class="active" href="admissions.html">Admissions</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="page-header">
+  <h1>Admissions Information</h1>
+</section>
+
+<main class="container">
+
+  <h2>Application Process</h2>
+  <ol>
+    <li>Submit online application form</li>
+    <li>Upload certificates & documents</li>
+    <li>Pay application fee</li>
+    <li>Wait for selection confirmation</li>
+  </ol>
+
+  <h2>Requirements</h2>
+  <ul>
+    <li>SSC & HSC Certificates</li>
+    <li>National ID / Passport</li>
+    <li>2 Passport-size Photos</li>
+  </ul>
+
+  <h2>Admission Deadlines</h2>
+  <table class="table">
+    <tr>
+      <th>Semester</th>
+      <th>Opens</th>
+      <th>Closes</th>
+    </tr>
+    <tr>
+      <td>Spring</td>
+      <td>December 1</td>
+      <td>January 31</td>
+    </tr>
+    <tr>
+      <td>Summer</td>
+      <td>April 1</td>
+      <td>May 31</td>
+    </tr>
+    <tr>
+      <td>Fall</td>
+      <td>July 1</td>
+      <td>August 31</td>
+    </tr>
+  </table>
+
+</main>
+
+<footer class="footer">
+  <p>&copy; 2025 DIU.</p>
+</footer>
+
+<script>
+document.querySelector(".nav-toggle")
+  .addEventListener("click", () =>
+    document.querySelector(".nav").classList.toggle("open"));
+</script>
+
+</body>
+</html>

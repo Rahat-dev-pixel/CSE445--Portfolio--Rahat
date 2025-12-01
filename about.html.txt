@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About DIU</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-container">
+    <div class="logo">DIU</div>
+    <button class="nav-toggle">☰</button>
+    <nav class="nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="about.html">About</a></li>
+        <li><a href="academics.html">Academics</a></li>
+        <li><a href="admissions.html">Admissions</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="page-header">
+  <h1>About Daffodil International University</h1>
+</section>
+
+<main class="container two-column">
+
+  <div>
+    <h2>Our History</h2>
+    <p>
+      Founded in 2002, Daffodil International University (DIU) is one of the most 
+      prestigious private universities in Bangladesh. With a strong commitment 
+      to digital transformation and innovation, DIU has become a global model 
+      for modern higher education.
+    </p>
+  </div>
+
+  <div>
+    <h2>Mission</h2>
+    <p>
+      Empower learners with futuristic skills and knowledge to create better 
+      opportunities for society and the nation.
+    </p>
+
+    <h2>Vision</h2>
+    <p>
+      To be a world-leading university recognized for excellence, innovation, 
+      research, and global engagement.
+    </p>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <p>&copy; 2025 Daffodil International University.</p>
+</footer>
+
+<script>
+  document.querySelector(".nav-toggle")
+    .addEventListener("click", () =>
+      document.querySelector(".nav").classList.toggle("open")
+    );
+</script>
+
+</body>
+</html>
