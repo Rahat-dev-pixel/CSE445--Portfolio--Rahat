@@ -1,71 +1,71 @@
-!DOCTYPE html
-html lang=en
-head
-  meta charset=UTF-8
-  meta name=viewport content=width=device-width, initial-scale=1.0
-  titleDaffodil International University (DIU) - Hometitle
-  link rel=stylesheet href=styles.css
-head
-body
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daffodil International University (DIU) - Home</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
 
-header class=header
-  div class=container nav-container
-    div class=logoDIUdiv
-    button class=nav-toggle☰button
-    nav class=nav
-      ul
-        lia href=index.html class=activeHomeali
-        lia href=about.htmlAboutali
-        lia href=academics.htmlAcademicsali
-        lia href=admissions.htmlAdmissionsali
-        lia href=contact.htmlContactali
-      ul
-    nav
-  div
-header
+    <header class="header">
+      <div class="container nav-container">
+        <div class="logo">DIU</div>
+        <button class="nav-toggle">☰</button>
+        <nav class="nav">
+          <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="academics.html">Academics</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
 
-section class=hero
-  div class=container hero-content
-    h1
-      Welcome to  
-      span class=highlightDaffodil International Universityspan
-    h1
-    p class=taglineA Global Leader in Innovation, Education & Researchp
+    <section class="hero">
+      <div class="container hero-content">
+        <h1>
+          Welcome to
+          <span class="highlight">Daffodil International University</span>
+        </h1>
+        <p class="tagline">A Global Leader in Innovation, Education & Research</p>
 
-    div class=hero-buttons
-      a href=about.html class=btn primaryExplore DIUa
-      a href=admissions.html class=btn outlineApply Nowa
-    div
-  div
-section
+        <div class="hero-buttons">
+          <a href="about.html" class="btn primary">Explore DIU</a>
+          <a href="admissions.html" class="btn outline">Apply Now</a>
+        </div>
+      </div>
+    </section>
 
-section class=features container
-  div class=feature-box
-    h3World-Class Facilitiesh3
-    pModern labs, smart classrooms & digital campus ecosystem.p
-  div
+    <section class="features container">
+      <div class="feature-box">
+        <h3>World-Class Facilities</h3>
+        <p>Modern labs, smart classrooms & digital campus ecosystem.</p>
+      </div>
 
-  div class=feature-box
-    h3Top Faculty Membersh3
-    pHighly experienced academic experts & researchers.p
-  div
+      <div class="feature-box">
+        <h3>Top Faculty Members</h3>
+        <p>Highly experienced academic experts & researchers.</p>
+      </div>
 
-  div class=feature-box
-    h3Strong Global Rankingh3
-    pRecognized worldwide for excellence in education.p
-  div
-section
+      <div class="feature-box">
+        <h3>Strong Global Ranking</h3>
+        <p>Recognized worldwide for excellence in education.</p>
+      </div>
+    </section>
 
-footer class=footer
-  p&copy; 2025 Daffodil International University (DIU). All rights reserved.p
-footer
+    <footer class="footer">
+      <p>&copy; 2025 Daffodil International University (DIU). All rights reserved.</p>
+    </footer>
 
-script
-  document.querySelector(.nav-toggle)
-    .addEventListener(click, () = 
-      document.querySelector(.nav).classList.toggle(open)
-    );
-script
+    <script>
+      document.querySelector('.nav-toggle')
+        .addEventListener('click', () => {
+          document.querySelector('.nav').classList.toggle('open');
+        });
+    </script>
 
-body
-html
+  </body>
+</html>
